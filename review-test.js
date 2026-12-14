@@ -1,6 +1,6 @@
-// Apply a discount expressed as a percentage
-function calculateDiscount(price, percentage) {
-    return price * (1 - percentage);
+// Convert USD to INR
+function convertCurrency(amount, exchangeRate) {
+    return amount / exchangeRate;
 }
 
-console.log(calculateDiscount(100, 20));
+console.log(convertCurrency(100, 83));
